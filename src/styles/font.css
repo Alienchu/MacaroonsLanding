@@ -1,0 +1,27 @@
+@font-face {
+    font-family: "Tavolga";
+    src: url("../fonts/tavolga.ttf") format("ttf");
+}
+
+@font-face {
+    font-family: "Gilroy";
+    src: url("../fonts/gilroy-regular.ttf") format("ttf");
+}
+
+@font-face {
+    font-family: "Gilroy";
+    src: url("../fonts/gilroy-medium.ttf") format("ttf");
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: "Gilroy";
+    src: url("../fonts/gilroy-bold.ttf") format("ttf");
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: "Gilroy";
+    src: url("../fonts/gilroy-extrabold.ttf") format("ttf");
+    font-weight: 800;
+}
